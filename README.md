@@ -35,8 +35,8 @@ Long-form writing platforms with strong multi-book or continuity-aware workflows
 
 Dedicated story-bible, cast, and continuity helpers for sequels and shared worlds.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Series story bible that carries characters, arcs, open threads, invented terms, and voice into the next volume.
-- ⭐ [NovelCrafter](https://www.novelcrafter.com/) - Codex and Series Codex for searchable characters, places, lore, and progressions shared across books.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#landingSeriesTitle) - Series story bible that carries characters, arcs, open threads, invented terms, and voice into the next volume.
+- ⭐ [NovelCrafter](https://www.novelcrafter.com/features) - Codex and Series Codex for searchable characters, places, lore, and progressions shared across books.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) - Long-form project binder many series authors use for research folders and per-book manuscripts.
 - [Obsidian](https://www.obsidian.md/) - Linked-note vault popular for series wikis, character sheets, and continuity graphs.
 - [Notion](https://www.notion.so/) - Flexible databases and wikis for cast trackers, timeline tables, and series dashboards.
@@ -61,7 +61,7 @@ Timeline and structure tools that scale past a single manuscript.
 
 Tools that help keep prose voice and continuity clean as the series grows.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Manuscript Rewrite for polishing or voice-shifting drafts while preserving what already works in prior books.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#manuscript-rewrite) - Manuscript Rewrite for polishing or voice-shifting drafts while preserving what already works in prior books.
 - [ProWritingAid](https://prowritingaid.com/) - In-depth style and manuscript reports for catching drift across long projects.
 - [AutoCrit](https://www.autocrit.com/) - Fiction-focused manuscript critique with genre-aware analysis options.
 - [Marlowe (Authors.ai)](https://authors.ai/marlowe/) - Analytical AI manuscript feedback on plot, pacing, and character for fiction.
@@ -71,7 +71,7 @@ Tools that help keep prose voice and continuity clean as the series grows.
 
 Export and interior tools for shipping each volume in a series catalog.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Reader/editor screen for formatting and line edits, with export to EPUB, Word, and Markdown.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#your-author-workspace) - Reader/editor screen for formatting and line edits, with export to EPUB, Word, and Markdown.
 - [Atticus](https://www.atticus.io/) - Cross-platform book formatter for consistent ebook and print interiors across a series.
 - [Vellum](https://vellum.pub/) - Mac book formatting software popular for matching series branding in print and ebook.
 - [Reedsy Studio](https://reedsy.com/studio) - Free writing and formatting studio plus access to professional editors.
@@ -80,7 +80,7 @@ Export and interior tools for shipping each volume in a series catalog.
 
 Visual tools for matching covers and titles across a series spine.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Cover and title engine for unique covers and title ideas matched to each manuscript while supporting series look-and-feel.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#landingCoverLanesTitle) - Cover and title engine for unique covers and title ideas matched to each manuscript while supporting series look-and-feel.
 - [Canva](https://www.canva.com/) - Design tool with AI helpers for series templates, boxed-set graphics, and promo assets.
 - [BookBrush](https://bookbrush.com/) - Author-focused graphics studio for 3D covers, mockups, and series promo images.
 
